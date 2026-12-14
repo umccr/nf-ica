@@ -61,7 +61,7 @@ patches:
   md5sum: ff9b058a1485e0ee11073c6dce1b75d4
   description: Oncoanalyser 3.0.0 wrapica nextflow injection
 - name: oncoanalyser_3_min_version_update
-  path: patches/5ea3fd4c62243688ad1d83693757e90e.txt
-  md5sum: 5ea3fd4c62243688ad1d83693757e90e
+  path: patches/8185b0c38b4cd8a87dc56f09951617ea.txt
+  md5sum: 8185b0c38b4cd8a87dc56f09951617ea
   description: Update oncoanalyser 3 minimum version from 25.10.4 to 25.10.2 for
     ICA compatibility
